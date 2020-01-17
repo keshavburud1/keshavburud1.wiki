@@ -1,4 +1,4 @@
 #KLETECH
-Sl.No| Name | USN 
+Sl.No|Name|USN 
 
 
